@@ -1,0 +1,52 @@
+{
+  "@@locale": "en",
+
+  "emergencyContacts": "Emergency Contacts",
+  "@emergencyContacts": {},
+
+  "addEmergencyContact": "Add Emergency Contact",
+  "@addEmergencyContact": {},
+
+  "contactAddedSuccessfully": "Contact added successfully",
+  "@contactAddedSuccessfully": {},
+
+  "add": "Add",
+  "@add": {},
+
+  "medicalInformation": "Medical Information",
+  "@medicalInformation": {},
+
+  "addMedicine": "Add Medicine/Chronic Illness",
+  "@addMedicine": {},
+
+  "medicineName": "Medicine/Illness Name",
+  "@medicineName": {},
+
+  "notes": "Notes",
+  "@notes": {},
+
+  "medicineAddedSuccessfully": "Medicine added successfully",
+  "@medicineAddedSuccessfully": {},
+
+  "noNotes": "No Notes",
+  "@noNotes": {},
+
+  "changePhoto": "Change Photo",
+  "@changePhoto": {},
+
+  "lastRequest": "Last Request",
+  "@lastRequest": {},
+
+  "avgResponseTime": "Average Response Time",
+  "@avgResponseTime": {},
+
+  "totalRequests": "Total Requests",
+  "@totalRequests": {},
+
+  "generalPerformance": "General Performance",
+  "@generalPerformance": {},
+
+  "statsUsage": "Usage Stats",
+  "@statsUsage": {}
+  
+}

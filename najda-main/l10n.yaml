@@ -1,0 +1,5 @@
+# l10n.yaml file
+arb-dir: lib/l10n
+template-arb-file: app_en.arb
+output-localization-file: app_localizations.dart
+untranslated-messages-file: lib/l10n/missing_ar_translations.txt # <--- هذا هو السطر الذي تضيفه
